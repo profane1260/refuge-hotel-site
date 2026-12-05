@@ -1,0 +1,19 @@
+:root{--fond:#131a2b;--carte:#1c2640;--texte:#eef2fb;--doux:#aab6d3;--or:#ffd257;--rouge:#e5534b;--lien:#8fc3ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+header img{width:72px;height:72px;border-radius:16px}
+header .nom{font-weight:800;font-size:22px}
+nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin:8px 0 24px;font-size:15px}
+a{color:var(--lien)}
+h1{font-size:28px;line-height:1.25;margin:16px 0 8px}
+h2{font-size:20px;margin:28px 0 8px;color:var(--or)}
+.carte{background:var(--carte);border-radius:14px;padding:16px 18px;margin:16px 0}
+.a-remplir{background:var(--rouge);color:#fff;padding:1px 6px;border-radius:6px;font-weight:700}
+.petit{color:var(--doux);font-size:14px}
+.heros{text-align:center;padding:24px 0}
+.heros img{width:160px;height:160px;border-radius:36px;box-shadow:0 8px 30px #0008}
+.heros p{color:var(--doux)}
+ul{padding-left:22px}
+footer{margin-top:40px;color:var(--doux);font-size:14px}
