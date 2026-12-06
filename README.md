@@ -14,6 +14,6 @@ Le code du jeu n'est **pas** ici : il reste dans un dépôt privé.
 - Responsable de la protection des renseignements personnels (Loi 25, Québec) : Boyi Coulibaly.
 
 ## À tenir à jour
-La politique de confidentialité décrit les achats Apple et les publicités Google AdMob (récompensées, au choix).
+La politique de confidentialité décrit les achats Apple, les publicités Google AdMob (récompensées, au choix) et les statistiques anonymes GameAnalytics (seulement si le joueur dit oui).
 Si un outil de statistiques ou une autre régie publicitaire est ajouté, mettre la page à jour **avant** la publication
 de la version qui l'utilise, et changer la date en haut.
